@@ -1,0 +1,45 @@
+{
+  "name": "ShopSettings",
+  "type": "object",
+  "properties": {
+    "shopName": {
+      "type": "string"
+    },
+    "shopNameAr": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "hours": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "string"
+    }
+  },
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
